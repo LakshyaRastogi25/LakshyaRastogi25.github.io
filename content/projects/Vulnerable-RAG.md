@@ -1,5 +1,6 @@
 ---
 title: "Exploiting an Enterprise AI: Chaining Vulnerabilities in a RAG HR Gateway"
+date: 2026-05-10
 draft: false
 author: "Lakshya Rastogi"
 description: "A deliberately vulnerable Retrieval-Augmented Generation (RAG) application built to demonstrate Indirect Prompt Injection, Insecure output handling and sensitive data exposure"
@@ -9,7 +10,7 @@ tags: ["AI Security", "Prompt Injection", "OWASP LLM Top 10", "LangChain", "Grad
 
 **Quick Links:**
 * **Source Code:** [View on GitHub (vulnerable-rag-agent)](https://github.com/LakshyaRastogi25/vulnerable-rag-agent)
-* **Author:** [Connect with Lakshya Rastogi on LinkedIn](https://www.linkedin.com/in/lakshya-rastogi-0446a527b)
+* **Author:** [Connect with Lakshya Rastogi on LinkedIn](https://www.linkedin.com/in/lakshya-rastogi-sec/)
 
 ## Executive Summary: The AI Blind Spot
 

@@ -1,5 +1,6 @@
 ---
 title: "Building an Active Machine Learning Application Firewall (MLAF)"
+date: 2026-06-15
 draft: false
 tags: ["AI Security", "Adversarial ML", "Python", "FastAPI", "Offensive Security", "Docker"]
 categories: ["Projects"]
