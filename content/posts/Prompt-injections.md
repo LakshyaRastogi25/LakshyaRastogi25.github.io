@@ -1,5 +1,6 @@
 ---
 title: "The Anatomy of a Prompt Injection: Direct, Indirect, and Jailbreaks"
+date: 2026-04-12
 draft: false 
 tags: ["AI Security", "Red Teaming", "LLM", "penetration testing", "OWASP"]
 ---

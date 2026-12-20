@@ -1,5 +1,6 @@
 ---
 title: "Beyond the Black Box: Mastering Insecure Output Handling (OWASP LLM05)"
+date: 2026-04-20
 draft: false
 tags: ["AI Security", "Red Teaming", "LLM", "penetration testing", "OWASP"]
 ---
